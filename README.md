@@ -41,6 +41,6 @@ Baton Rouge, LA
 
 ## Current Focus
 
-- Networking and security fundamentals (CySA+ track)
+- Networking and security fundamentals
 - Self-hosted infrastructure: Beelink + Proxmox VMs for personal AI runtimes
 - AI-augmented client work: turning agent skills into shippable products
