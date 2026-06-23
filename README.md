@@ -2,6 +2,8 @@
 
 **Through His grace alone.**
 
+Student | Developer | Veteran
+
 Baton Rouge, LA
 
 ---
