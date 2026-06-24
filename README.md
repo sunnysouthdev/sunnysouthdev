@@ -33,10 +33,6 @@ Baton Rouge, LA
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
 
-## Certifications
-
-![CompTIA CySA+](https://img.shields.io/badge/CompTIA%20CySA%2B-In%20Progress-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
-
 ---
 
 ## Current Focus
